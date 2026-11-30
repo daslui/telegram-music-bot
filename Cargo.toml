@@ -6,7 +6,7 @@ edition = "2024"
 [dependencies]
 teloxide = { version = "0.17", default-features = false, features = ["macros", "ctrlc_handler", "rustls"] }
 log = "0.4.29"
-pretty_env_logger = "0.5"
+pretty_env_logger = "0.6"
 tokio = { version = "1.50.0", features = ["rt-multi-thread", "macros"] }
 rspotify = { version = "0.16.1", default-features = false, features = ["client-reqwest", "reqwest-rustls-tls"] }
 serde = "1.0.228"
